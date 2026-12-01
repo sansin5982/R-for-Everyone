@@ -35,6 +35,12 @@ Chapters:
 - [Select Filter Arrange](chapters/L24-select-filter-arrange)
 - [Mutate and Casewhen](chapters/L25-mutate-and-case-when)
 - [Group by and Summarise](chapters/L26-group-by-and-summarise)
+- [Tidy Data and Pivot longer](chapters/L27-tidy-data-and-pivot-longer)
+- [Pivot Wider Separate and
+  Unite](chapters/L28-pivot-wider-separate-and-unite)
+- [Joining Tables](chapters/L29-joining-tables)
+- [Stacking duplicates and missing
+  data](chapters/L30-stacking-duplicates-and-missing-data)
 - [Advanced Functions and Functional
   Programming](chapters/21-advanced-functions-and-functional-programming-in-r)
 - [Introduction to Tidyverse and
