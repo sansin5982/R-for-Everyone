@@ -31,19 +31,10 @@ Chapters:
 - [Loops](chapters/L20-loops)
 - [Writing Your Own Functions](chapters/L21-writing-your-own-functions)
 - [The apply family](chapters/L22-the-apply-family)
-- [Working with Files and
-  Directories](chapters/14-working-with-files-and-directories)
-- [Importing and Exporting Research
-  Data](chapters/15-importing-and-exporting-research-data)
-- [Data Cleaning and Quality
-  Control](chapters/16-data-cleaning-and-quality-control-in-r)
-- [Data Transformation and Feature
-  Engineering](chapters/17-data-transformation-and-feature-engineering-in-r)
-- [Working with Character
-  Strings](chapters/18-working-with-character-strings-in-r)
-- [Regular Expressions](chapters/19-regular-expressions-in-r)
-- [Working with Dates and
-  Times](chapters/20-working-with-dates-and-times-in-r)
+- [Tibbles and the Pipe](chapters/L23-tibbles-and-the-pipe)
+- [Select Filter Arrange](chapters/L24-select-filter-arrange)
+- [Mutate and Casewhen](chapters/L25-mutate-and-case-when)
+- [Group by and Summarise](chapters/L26-group-by-and-summarise)
 - [Advanced Functions and Functional
   Programming](chapters/21-advanced-functions-and-functional-programming-in-r)
 - [Introduction to Tidyverse and
