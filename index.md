@@ -48,9 +48,11 @@ Chapters:
   Plots](chapters/L33-comparing-groups-with-plots)
 - [Panels Scales Themes and
   Saving](chapters/L34-panels-scales-themes-and-saving)
-- [Data Manipulation with Dplyr part
-  I](chapters/23-data-manipulation-with-dplyr-part-i)
-- [Data Manipulation with Dplyr part
-  II](chapters/24-data-manipulation-with-dplyr-part-ii)
-- [Joining and Combining
-  Datasets](chapters/25-joining-and-combining-datasets)
+- [Working with text stringr](chapters/L35-working-with-text-stringr)
+- [Regular Expressions](chapters/L36-regular-expressions)
+- [Dates and times with
+  lubridate](chapters/L37-dates-and-times-with-lubridate)
+- [Factors and categories with
+  forcats](chapters/L38-factors-and-categories-with-forcats)
+- [Capstone from raw files to
+  report](chapters/L39-capstone-from-raw-files-to-report)

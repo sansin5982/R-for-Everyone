@@ -2,9 +2,6 @@ Lesson 34: Panels, Scales, Themes and Saving Plots
 ================
 Dr. Sandeep Kumar Singh
 
-**Level:** Intermediate · **Module 8:** Importing data and plotting ·
-**Time:** about 55 minutes
-
 > **The real question for today:** How did the reported tuberculosis
 > (TB) rate change between 1995 and 2012 in India, Brazil, Denmark and
 > South Africa, when their levels differ by a factor of 100? One plot
