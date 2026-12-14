@@ -41,10 +41,13 @@ Chapters:
 - [Joining Tables](chapters/L29-joining-tables)
 - [Stacking duplicates and missing
   data](chapters/L30-stacking-duplicates-and-missing-data)
-- [Advanced Functions and Functional
-  Programming](chapters/21-advanced-functions-and-functional-programming-in-r)
-- [Introduction to Tidyverse and
-  Tibbles](chapters/22-introduction-to-tidyverse-and-tibbles)
+- [Importing and Exporting
+  Data](chapters/L31-importing-and-exporting-data)
+- [First Plots with ggplot2](chapters/L32-first-plots-with-ggplot2)
+- [Comparing Groups with
+  Plots](chapters/L33-comparing-groups-with-plots)
+- [Panels Scales Themes and
+  Saving](chapters/L34-panels-scales-themes-and-saving)
 - [Data Manipulation with Dplyr part
   I](chapters/23-data-manipulation-with-dplyr-part-i)
 - [Data Manipulation with Dplyr part
